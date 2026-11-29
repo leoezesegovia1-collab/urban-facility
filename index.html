@@ -157,7 +157,7 @@
             box-shadow: 0 3px 12px #0003;
         }
         footer .wrap { padding-bottom: 42px; }
-    </style>
+     .call-float{position:fixed;bottom:16px;left:16px;z-index:2;background:#1e3a8a;color:white;box-shadow:0 3px 12px #0003} .quote-form{display:grid;gap:12px;max-width:680px}.quote-form label{display:grid;gap:4px;font-weight:650}.quote-form input,.quote-form select,.quote-form textarea{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;width:100%}.quote-form button{border:0;cursor:pointer;font:inherit;font-weight:700}details{padding:12px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700} </style>
     <link rel="canonical" href="https://leoezesegovia1-collab.github.io/urban-facility/">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Urban Facility","url":"https://leoezesegovia1-collab.github.io/urban-facility/","telephone":"+54 11 6050 5691","areaServed":["Pilar","Zona Norte de Buenos Aires","San Isidro"],"description":"Electricidad, climatización, refrigeración y mantenimiento integral."}</script>
 </head>
@@ -213,6 +213,9 @@
         </section>
 
         <section class="gallery" aria-labelledby="servicios-locales"><h2 id="servicios-locales">Servicios en Zona Norte</h2><p class="intro">Atendemos hogares, comercios, empresas y consorcios de Zona Norte: Pilar, Escobar, Tigre, Malvinas Argentinas, San Fernando, San Isidro y localidades cercanas. Consultá disponibilidad.</p><div class="services"><article class="service"><h3><a href="electricista-pilar.html">Electricista en Zona Norte</a></h3><p>Instalaciones eléctricas, tableros y diagnóstico de fallas</p></article><article class="service"><h3><a href="aire-acondicionado-pilar.html">Instalación y reparación de aire acondicionado en Zona Norte</a></h3><p>Service de split, inverter y aire central</p></article><article class="service"><h3><a href="refrigeracion-zona-norte.html">Refrigeración y service de heladeras en Zona Norte</a></h3><p>Heladeras, freezers y frío comercial</p></article><article class="service"><h3><a href="mantenimiento-integral-pilar.html">Mantenimiento integral de propiedades en Zona Norte</a></h3><p>Servicios para empresas, comercios y consorcios</p></article></div></section>
+<section class="gallery" aria-labelledby="empresas"><h2 id="empresas">Mantenimiento para empresas y consorcios</h2><p>Coordinamos mantenimiento preventivo y correctivo, diagnóstico de instalaciones eléctricas y climatización, adecuaciones y obras. Consultanos por trabajos puntuales o un plan de mantenimiento según las necesidades del inmueble.</p><a class="button primary" href="https://wa.me/541160505691?text=Hola%2C%20necesito%20mantenimiento%20para%20una%20empresa%20o%20consorcio">Consultar mantenimiento</a></section>
+<section class="gallery" aria-labelledby="presupuesto"><h2 id="presupuesto">Solicitá tu presupuesto</h2><p>Completá los datos para preparar tu consulta por WhatsApp. El mensaje se envía únicamente cuando lo confirmás en WhatsApp.</p><form class="quote-form" id="quote-form"><label>Nombre<input name="nombre" autocomplete="name" required></label><label>Localidad<input name="localidad" required></label><label>Servicio<select name="servicio" required><option value="">Seleccioná un servicio</option><option>Aire acondicionado</option><option>Refrigeración comercial</option><option>Electricidad y tableros</option><option>Heladeras y lavarropas</option><option>Obras y remodelaciones</option><option>Mantenimiento integral</option><option>Otro</option></select></label><label>Detalle del trabajo<textarea name="detalle" rows="4" required></textarea></label><button class="button primary" type="submit">Preparar consulta por WhatsApp</button></form></section>
+<section class="gallery" aria-labelledby="preguntas"><h2 id="preguntas">Preguntas frecuentes</h2><details><summary>¿En qué zonas trabajan?</summary><p>Zona Norte, desde Pilar hasta San Isidro. Consultanos por disponibilidad en tu localidad.</p></details><details><summary>¿Instalan y reparan aires acondicionados?</summary><p>Sí, atendemos split, inverter y sistemas centrales, según el equipo y el trabajo requerido.</p></details><details><summary>¿Realizan carga de gas?</summary><p>Evaluamos el circuito y la necesidad de refrigerante mediante diagnóstico.</p></details><details><summary>¿Trabajan con empresas y consorcios?</summary><p>Sí, coordinamos trabajos puntuales y mantenimiento preventivo y correctivo.</p></details><details><summary>¿Cómo solicito un presupuesto?</summary><p>Contactanos por teléfono o WhatsApp indicando localidad, equipo y problema.</p></details></section>
         <section class="gallery" aria-labelledby="galeria">
             <h2 id="galeria">Galería de trabajos y servicios</h2>
             <p class="intro">Tocá una imagen para verla en tamaño grande.</p>
@@ -233,6 +236,7 @@
 
     <a class="button primary whatsapp-float" href="https://wa.me/541160505691?text=Hola%2C%20quisiera%20solicitar%20un%20presupuesto%20para%20Urban%20Facility" target="_blank" rel="noopener noreferrer">WhatsApp</a>
 
+    <a class="button call-float" href="tel:+541160505691">Llamar</a>
     <footer>
         <div class="wrap">
             <p>Urban Facility · Zona Norte</p>
@@ -240,6 +244,7 @@
     </footer>
 
     <script>
+        document.getElementById("quote-form").addEventListener("submit",function(e){e.preventDefault();const d=new FormData(this);const msg=["Hola Urban Facility, quisiera solicitar un presupuesto.","Nombre: "+d.get("nombre"),"Localidad: "+d.get("localidad"),"Servicio: "+d.get("servicio"),"Detalle: "+d.get("detalle")].join("\n");window.location.href="https://wa.me/541160505691?text="+encodeURIComponent(msg);});
         const categories = [
             {
                 id: "electricidad",
